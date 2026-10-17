@@ -7,7 +7,31 @@
     <language>en</language>
   
     
+    
     <item>
+      <title>Version 1.2.0</title>
+      <pubDate>Sat, 17 Oct 2026 20:02:54 +0300</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><em>2026-10-17</em></p>
+<ul>
+<li><strong>Split editor (⌥⌘S)</strong> — Two panes, each with its own tabs and its own file. Move a tab across from its context menu, switch panes with ⌥⌘P.</li>
+<li><strong>Your session comes back</strong> — Open panels, panel widths, expanded folders and the cursor position in every file are restored per repository when you reopen it.</li>
+<li><strong>Resolve merge conflicts in Rift</strong> — Conflicted files list every conflict with both sides side by side: take current, incoming or both, jump to the line, then mark it resolved. Abort the merge from the same panel.</li>
+<li><strong>Commit history</strong> — Search the log by message or author, expand a commit to see what it touched, and open any file at that revision against your working tree.</li>
+<li><strong>Multiple terminals</strong> — The drawer keeps as many shells as you want, each in its own tab (⌃⌘T). Switching tabs no longer kills what was running.</li>
+<li><strong>Peek definition and references (⌥⌘D / ⌥⌘R)</strong> — Look at a definition or every usage inline, without losing your place.</li>
+<li><strong>PR threads you can finish</strong> — Resolve and reopen review threads, and see them as markers in the editor gutter with the comment on hover.</li>
+<li><strong>Undo for git</strong> — Stash and commit now say what happened and offer an Undo; push, pull and fetch report completion instead of going quiet.</li>
+<li><strong>Editor zoom</strong> — ⌘+ and ⌘- resize the code, ⌘0 puts it back.</li>
+<li><strong>Motion that respects you</strong> — Panels slide instead of snapping, the active tab indicator glides, counters roll — and all of it stops when macOS Reduce Motion is on.</li>
+<li><strong>Crash reports and usage counts are now yours to turn off</strong> — Settings → General has separate switches for each. Crash reports carry stack traces, never file contents or paths; usage counts are anonymous.</li>
+<li><strong>Safe Apply can use a branch</strong> — Optionally commit onto a <code>safe-apply/…</code> branch so a reviewed change is merged deliberately rather than landing on main.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/Coursion-Studio/rift-website/releases/download/v1.2.0/Rift-1.2.0.dmg" type="application/octet-stream" sparkle:edSignature="9pKxNt9lmXS/E8hOq0+C1wdr657TC7HUWk9BvTMYR3u8oO5Tg+6+nqWrTht1gYzJroJfJ4qsxnqGHRcZTY5yAA==" length="20304515" />
+    </item>
+<item>
       <title>Version 1.1.0</title>
       <pubDate>Thu, 13 Aug 2026 00:13:29 +0300</pubDate>
       <sparkle:version>5</sparkle:version>
