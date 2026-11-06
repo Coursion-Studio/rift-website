@@ -9,6 +9,18 @@
     
     
     <item>
+      <title>Version 1.2.1</title>
+      <pubDate>Fri, 06 Nov 2026 10:26:07 +0300</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><em>2026-11-06</em></p>
+<ul>
+<li><strong>Fixed: false errors in <code>.ts</code> files</strong> — The editor no longer treats TypeScript files as JavaScript, so TS-only syntax like <code>satisfies</code> stops showing &quot;Type satisfaction expressions can only be used in TypeScript files&quot; (8037). Diff views get the same fix.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/Coursion-Studio/rift-website/releases/download/v1.2.1/Rift-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="JL2gl9NJUCHkKg3n3/nGGXeDZ39EyKmgur/UiM4Unfj5yGyPvGW/Z5nHG77t5SSK1iPtuEg17n2bgJgZ85+WBQ==" length="20298779" />
+    </item>
+    <item>
       <title>Version 1.2.0</title>
       <pubDate>Sat, 17 Oct 2026 20:02:54 +0300</pubDate>
       <sparkle:version>6</sparkle:version>
