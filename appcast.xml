@@ -8,7 +8,24 @@
   
     
     
+    
     <item>
+      <title>Version 1.2.2</title>
+      <pubDate>Sun, 08 Nov 2026 11:33:43 +0300</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><em>2026-11-08</em></p>
+<ul>
+<li><strong>Markdown preview updates as you type</strong> — No more saving to see changes. Only the edited part re-renders, so the preview never flickers or jumps.</li>
+<li><strong>A much better preview</strong> — GitHub-flavored rendering: syntax-highlighted code with a copy button, <code>[!NOTE]</code> / <code>[!WARNING]</code> callouts, task lists, scrollable tables, front matter, and heading anchors. Colors follow your theme.</li>
+<li><strong>Images and links just work</strong> — Relative images load from the repo, links to other files open them in Rift, web links open in your browser.</li>
+<li><strong>Stays in step with the editor</strong> — The preview follows your cursor; double-click any block to jump the editor to it.</li>
+<li><strong>Fixed</strong> — Inline code like <code>Home -&gt; Quiz</code> no longer shows as <code>-&amp;gt;</code>, and short code spans no longer break across lines.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/Coursion-Studio/rift-website/releases/download/v1.2.2/Rift-1.2.2.dmg" type="application/octet-stream" sparkle:edSignature="m5ex4yFimAEqyCxBZTijxMDlH4UaGMfD2K6eQjKtdopvb21HCwEqyeloNIyBiyXi2JREBh9Lpj27uwK+ip7hAw==" length="20415571" />
+    </item>
+<item>
       <title>Version 1.2.1</title>
       <pubDate>Fri, 06 Nov 2026 10:26:07 +0300</pubDate>
       <sparkle:version>7</sparkle:version>
