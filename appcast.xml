@@ -9,7 +9,48 @@
     
     
     
+    
     <item>
+      <title>Version 1.3.0</title>
+      <pubDate>Tue, 10 Nov 2026 23:14:06 +0300</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><em>2026-11-10</em></p>
+<p>Rift now saves for you, asks before anything could be lost, and lets you do more of your git and search work without leaving the editor.</p>
+<h5>Never lose an edit</h5>
+<ul>
+<li><strong>Autosave, on by default</strong> <code>square.and.arrow.down</code> — Files save as you pause and when you switch tabs or quit. Format on save still runs only on ⌘S. Turn it off in Settings → Files.</li>
+<li><strong>Rift asks before closing unsaved work</strong> <code>exclamationmark.triangle</code> — With autosave off, closing a tab, a window or the app with unsaved files asks you to Save, Don&#x27;t Save or Cancel.</li>
+</ul>
+<h5>Git, one piece at a time</h5>
+<ul>
+<li><strong>Stage, unstage or discard a single hunk</strong> <code>plus.forwardslash.minus</code> — Hover a change to act on just that hunk. Discards come with Undo.</li>
+<li><strong>Amend the last commit</strong> <code>pencil.line</code> — One checkbox in the commit panel, with a warning if that commit is already pushed.</li>
+</ul>
+<h5>Find and change</h5>
+<ul>
+<li><strong>Replace across files</strong> <code>text.magnifyingglass</code> — Open Replace in the Search panel and replace everywhere, per file or per match. Regex capture groups work, files with unsaved edits are skipped, and Undo puts everything back.</li>
+<li><strong>Quick Open keeps your Enter</strong> <code>magnifyingglass</code> — Press Enter while Rift is still indexing and the first match opens as soon as it&#x27;s ready.</li>
+<li><strong>Bookmarks</strong> <code>bookmark</code> — ⌥⌘K marks a line, ⌥⌘L and ⌥⌘J jump between marks across files. Marks follow your edits and come back with the repo.</li>
+</ul>
+<h5>Write code your way</h5>
+<ul>
+<li><strong>AI completions as you type</strong> <code>sparkles</code> — Ghost text you accept with Tab, from Claude, OpenAI or a local Ollama model. Off until you turn it on in Settings → Editor. Secrets like <code>.env</code> and ignored files are never sent.</li>
+<li><strong>Vim mode</strong> <code>keyboard</code> — Turn it on in Settings → Editor. The status bar shows the mode, and <code>:w</code> and <code>:q</code> work.</li>
+<li><strong>Zen mode (⌃⌘Z)</strong> <code>rectangle.center.inset.filled</code> — Hides every panel and centers the code. Press it again to get your exact layout back.</li>
+<li><strong>Markdown preview, open by default</strong> <code>doc.richtext</code> — The new Preview button in the editor&#x27;s top right turns it on and off.</li>
+</ul>
+<h5>Terminal and macOS</h5>
+<ul>
+<li><strong>⌘K clears the terminal</strong> <code>terminal</code> — Right-click it for Rift&#x27;s own menu with Copy, Paste, Select All and Clear.</li>
+<li><strong>Use your favourite terminal</strong> <code>macwindow</code> — The built-in terminal stays the default. Settings → CLI can send &quot;Open in Terminal&quot; to Terminal, iTerm, Warp, Ghostty or any app you pick.</li>
+<li><strong>Rift in Finder&#x27;s Open With</strong> <code>folder</code> — Open source files and folders in Rift straight from Finder.</li>
+<li><strong>Shortcuts and Spotlight</strong> <code>command</code> — &quot;Open a repository in Rift&quot;, &quot;Open a file in Rift&quot; and &quot;Review changes in Rift&quot; are ready to use in the Shortcuts app.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/Coursion-Studio/rift-website/releases/download/v1.3.0/Rift-1.3.0.dmg" type="application/octet-stream" sparkle:edSignature="cMTjN69kiZFH5Ij7kU6/NpfGLwGkW0rMqAPW8050x9GJSaGh/Qs0LVOC7LbcH8LenRdybT6lRur5lERHcWl3Aw==" length="20966172" />
+    </item>
+<item>
       <title>Version 1.2.2</title>
       <pubDate>Sun, 08 Nov 2026 11:33:43 +0300</pubDate>
       <sparkle:version>8</sparkle:version>
