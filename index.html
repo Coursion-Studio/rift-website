@@ -4,14 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rift — Review, blame & verify AI-generated code on Mac</title>
-  <meta name="description" content="A native macOS cockpit for reviewing AI-written code. Agent-attribution blame, on-device risk triage, deep Claude review, Monaco diffs and GitHub PR threads — all local, on your own keys." />
+  <meta name="description" content="A native macOS cockpit for reviewing AI-written code. Agent-attribution blame, on-device risk triage, deep Claude review, Monaco diffs and GitHub PR threads. Triage runs on-device; optional deep review sends the code under review to Claude (Anthropic) on your own API key, not through our servers." />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
   <link rel="stylesheet" href="styles.css" />
   <meta property="og:title" content="Rift — Review, blame & verify AI-generated code on Mac" />
-  <meta property="og:description" content="See what your agent changed, which session produced each line, and whether it's safe to ship — before it merges. Native SwiftUI, local, BYO key." />
+  <meta property="og:description" content="See what your agent changed, which session produced each line, and whether it's safe to ship — before it merges. Native SwiftUI. On-device triage; optional deep review uses your Claude API key." />
   <meta property="og:image" content="icon.png" />
   <meta name="theme-color" content="#0E1224" />
   <script defer src="https://polaris-backend-489776622782.europe-west1.run.app/api/v1/analytics/t.js" data-site="rift.coursion.studio"></script>
@@ -41,7 +41,7 @@
         Generate code with whatever agent you like — Claude Code, Cursor, Codex,
         parallel worktrees — then switch to Rift to see <em>what changed, which
         agent run produced it, and whether it's safe to ship</em>. Before it merges.
-        Native SwiftUI, fully local, on your own keys.
+        Native SwiftUI. On-device triage. Optional deep review uses your Claude API key.
       </p>
       <div class="cta-grid" style="grid-template-columns:1fr">
         <div class="install-cmd" data-copy="brew install --cask coursion-studio/tools/rift">
@@ -57,7 +57,7 @@
       <div class="hero-stats three" id="hero-stats">
         <div class="stat"><strong>Agent-aware</strong><span>blame gutter</span></div>
         <div class="stat"><strong>On-device</strong><span>risk triage</span></div>
-        <div class="stat"><strong>Local</strong><span>your keys, your files</span></div>
+        <div class="stat"><strong>Your key</strong><span>optional deep review</span></div>
         <div class="stat" id="stat-downloads" hidden>
           <strong id="dl-count">0</strong><span>downloads</span>
         </div>
@@ -95,7 +95,7 @@
               AI review
             </div>
             <h3>AI that reviews<br />what AI wrote.</h3>
-            <p>State what the change was meant to do, then let Claude read the diff for real — bugs, dropped error handling, edits that don't match the intent. Findings come back ranked by severity; click one to jump straight to the line. Runs on your own API key.</p>
+            <p>State what the change was meant to do, then let Claude read the diff for real — bugs, dropped error handling, edits that don't match the intent. Findings come back ranked by severity; click one to jump straight to the line. Optional: the diff you review goes to Claude (Anthropic) on your own API key, not through our servers.</p>
             <ul class="pills">
               <li>Intent-aware</li><li>Severity-ranked</li><li>Click to jump</li><li>BYO key</li>
             </ul>
@@ -200,7 +200,7 @@
     <section id="inside">
       <div class="section-label">What's inside</div>
       <h2>Everything you need to read a change.</h2>
-      <p class="lede">A full review workspace — editor, git, language intelligence, and an agent, all local.</p>
+      <p class="lede">A full review workspace — editor, git, language intelligence, and an agent, built for your Mac.</p>
 
       <div class="grid">
         <div class="card">
@@ -271,8 +271,8 @@
         </div>
         <div class="card">
           <img class="feat-icon" src="icons/feature/local-keys.png" alt="" loading="lazy" width="62" height="62" />
-          <h3>Local &amp; on your keys</h3>
-          <p>Your files, your shell, your git. Triage runs on-device; deep review uses your own Claude key, stored in the Keychain — never a plist.</p>
+          <h3>On-device triage, your key</h3>
+          <p>Your files, your shell, your git. Triage runs on-device. Optional deep review sends the code under review to Claude (Anthropic) on your own key, stored in the Keychain, not through our servers.</p>
         </div>
         <div class="card">
           <img class="feat-icon" src="icons/feature/any-agent.png" alt="" loading="lazy" width="62" height="62" />

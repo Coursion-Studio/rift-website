@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy — Rift</title>
-  <meta name="description" content="Rift runs on your Mac and operates no servers. AI review is optional and runs on your own API key. Here's exactly what leaves your machine, and when." />
+  <meta name="description" content="Rift triages code on-device. Optional deep review uses your Claude API key and goes straight to Anthropic, not through our servers. Here's exactly what leaves your Mac, and when." />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
@@ -34,23 +34,26 @@
     <article class="prose">
       <div class="section-label">Privacy Policy</div>
       <h1>We run no servers.</h1>
-      <div class="updated">Last updated: July 27, 2026</div>
+      <div class="updated">Last updated: December 9, 2026</div>
 
       <h2>Summary</h2>
       <p>
         Rift is a Mac app that reviews code on your device. We — Coursion — operate no
-        servers, run no analytics, and receive nothing from your machine. The only time
-        data leaves your Mac is when <em>you</em> use an optional feature that calls a
-        third party directly on <em>your</em> credentials: a deep AI review (Anthropic),
-        or a GitHub action. Those are covered in detail below.
+        servers and never receive your code. Triage runs on-device. Optional features call
+        a third party directly on <em>your</em> credentials: a deep AI review (Anthropic)
+        or a GitHub action. Rift also sends anonymous crash reports and usage counts,
+        which you can turn off in Settings. All of it is covered below.
       </p>
 
       <h2>What we collect</h2>
       <p>
-        <strong>Nothing.</strong> There is no Coursion server in the loop. No analytics
-        SDK, no telemetry, no crash reporter that phones home, no account, no ads. Your
-        code, diffs, git history, and API keys stay on your Mac unless you invoke one of
-        the third-party features below.
+        <strong>Never your code.</strong> There is no Coursion server in the loop, no
+        account, and no ads. Your code, diffs, git history, and API keys stay on your Mac
+        unless you invoke one of the third-party features below. The app does send
+        anonymous crash reports (Sentry) and usage counts (PostHog), both on by default and
+        switchable in Settings. Usage counts are event names such as app launched or
+        feature used, with the app version. They contain no paths, file contents, or
+        personal data.
       </p>
 
       <h2>On-device by default</h2>
@@ -62,8 +65,8 @@
 
       <h2>AI deep review (optional, your key)</h2>
       <p>
-        When you explicitly run a deep review, Rift sends the relevant diff — and any
-        intent note you type — to Anthropic's API using <strong>your own API key</strong>,
+        When you explicitly run a deep review, Rift sends the diff under review, any
+        intent note you type, and recent authorship context for the touched lines to Anthropic's API using <strong>your own API key</strong>,
         over HTTPS, directly from your Mac. Coursion is not part of that request and never
         sees it. Anthropic's handling of that data is governed by its own terms; see
         <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">anthropic.com/legal/privacy</a>.
@@ -88,9 +91,11 @@
 
       <h2>Third-party services</h2>
       <p>
-        Rift bundles no third-party analytics, advertising, or crash-reporting SDKs. The
-        only outbound network calls are the ones you trigger: Anthropic (deep review),
-        GitHub (PR features), and Sparkle checking for app updates.
+        Rift bundles no advertising SDKs. Outbound network calls are the ones you trigger
+        (Anthropic for deep review, plus OpenAI if you choose it as the provider for chat,
+        completions or commit messages; GitHub for PR features), Sparkle checking for
+        updates, and the optional anonymous crash reports (Sentry) and usage counts
+        (PostHog) described above. Ollama, if you use it, runs on your own Mac.
       </p>
 
       <h2>Updates</h2>
